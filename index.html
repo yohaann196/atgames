@@ -3,297 +3,71 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>@games — Hand-made worlds, built at machine speed</title>
-  <meta name="claude:search" content="A dark, editorial studio website for @games, an independent game studio accelerated by AI. It features GAMB1T, a cel-shaded 3D chess action-adventure, with a trailer, screenshots, chapter roadmap, a build log from first commit to beta, and an open source call to action. The hero has an interactive chessboard grid with a wandering knight." />
-  <meta name="description" content="@games is an independent game studio that pairs human direction with AI-accelerated production. Now building GAMB1T, a 3D chess action-adventure playable in your browser." />
+  <title>@games</title>
+  <meta name="claude:search" content="The game library of @games, a small independent studio accelerated by AI. A dark page with a large wordmark and a shelf of game cards: GAMB1T, a 3D chess action-adventure playable free in the browser, and slots for more games coming soon." />
+  <meta name="description" content="@games is a small independent game studio accelerated by AI. Browse our library and play free in your browser." />
   <meta name="theme-color" content="#0c0b0e" />
-  <meta property="og:title" content="@games — Hand-made worlds, built at machine speed" />
-  <meta property="og:description" content="An independent game studio accelerated by AI. Now building GAMB1T: Dethrone the Seven." />
-  <meta property="og:image" content="assets/img/title.jpg" />
+  <meta property="og:title" content="@games" />
+  <meta property="og:description" content="A small game studio accelerated by AI. Play our games free in your browser." />
   <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,300..900&family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@400;600&family=Cinzel:wght@700;900&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,300..900&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="styles.css" />
 </head>
 <body>
-  <a class="skip" href="#main">Skip to content</a>
-
-  <header class="nav" id="top">
-    <a class="brand" href="#top" aria-label="@games home">
-      <span class="brand-at" aria-hidden="true">@</span><span class="brand-word">games</span>
-    </a>
+  <header class="nav">
+    <a class="brand" href="#" aria-label="@games home"><span>@</span>games</a>
     <nav aria-label="Primary">
-      <ul class="nav-links">
-        <li><a href="#games">Games</a></li>
-        <li><a href="#method">Method</a></li>
-        <li><a href="#log">Build log</a></li>
-        <li><a href="#open">Open source</a></li>
-      </ul>
+      <a href="#library">Library</a>
+      <a href="#about">About</a>
+      <a href="https://github.com/yohaann196" target="_blank" rel="noopener">GitHub ↗</a>
     </nav>
-    <a class="btn btn-small" href="https://yohaann196.github.io/gamb1t/" target="_blank" rel="noopener">Play GAMB1T <span aria-hidden="true">↗</span></a>
   </header>
 
-  <main id="main">
-    <!-- HERO -->
-    <section class="hero" aria-labelledby="hero-title">
-      <canvas class="hero-grid" aria-hidden="true"></canvas>
-      <div class="hero-inner wrap">
-        <p class="eyebrow reveal"><span class="dot"></span> Independent game studio · Est. 2026</p>
-        <h1 id="hero-title" class="hero-title">
-          <span class="line reveal">Hand-made worlds,</span>
-          <span class="line reveal">built at <em>machine speed.</em></span>
-        </h1>
-        <div class="hero-foot">
-          <p class="lede reveal">
-            @games pairs human direction with AI-accelerated production. We decide what a game should
-            feel like. Our agents help us build, test and ship it faster than a team our size has any right to.
-          </p>
-          <div class="hero-ctas reveal">
-            <a class="btn" href="#games">See what we're building</a>
-            <a class="btn btn-ghost" href="#method">How we work</a>
-          </div>
-        </div>
-      </div>
-
-      <dl class="hero-stats wrap" aria-label="GAMB1T, by the numbers">
-        <div class="stat reveal"><dt>first commit → playable beta</dt><dd><span data-count="48">48</span><small>hrs</small></dd></div>
-        <div class="stat reveal"><dt>commits to v1-beta</dt><dd><span data-count="100">100</span></dd></div>
-        <div class="stat reveal"><dt>lines of TypeScript</dt><dd><span data-count="26">26</span><small>k</small></dd></div>
-        <div class="stat reveal"><dt>automated tests</dt><dd><span data-count="109">109</span></dd></div>
-      </dl>
-    </section>
-
-    <div class="ticker" aria-hidden="true">
-      <div class="ticker-track">
-        <span>Now building <b>GAMB1T</b></span><i>◆</i>
-        <span>v1-beta · Chapter 1 out now</span><i>◆</i>
-        <span>Human-directed</span><i>◆</i>
-        <span>AI-accelerated</span><i>◆</i>
-        <span>Free in the browser</span><i>◆</i>
-        <span>Open source</span><i>◆</i>
-        <span>Chapter 2 · The Rifting Age · next</span><i>◆</i>
-        <span>Now building <b>GAMB1T</b></span><i>◆</i>
-        <span>v1-beta · Chapter 1 out now</span><i>◆</i>
-        <span>Human-directed</span><i>◆</i>
-        <span>AI-accelerated</span><i>◆</i>
-        <span>Free in the browser</span><i>◆</i>
-        <span>Open source</span><i>◆</i>
-        <span>Chapter 2 · The Rifting Age · next</span><i>◆</i>
-      </div>
-    </div>
-
-    <!-- FEATURED GAME -->
-    <section class="game" id="games" aria-labelledby="game-title">
-      <div class="game-bg" aria-hidden="true"></div>
-      <div class="wrap">
-        <div class="section-head">
-          <p class="kicker"><span class="idx">01</span> In progress</p>
-          <p class="status"><span class="pulse"></span> v1-beta · Chapter 1 playable now</p>
-        </div>
-
-        <div class="game-hero">
-          <div class="game-copy">
-            <p class="game-jp reveal" lang="ja">六十四の王国</p>
-            <h2 id="game-title" class="game-title reveal">GAMB<span>1</span>T</h2>
-            <p class="game-sub reveal">Dethrone the Seven</p>
-            <p class="game-desc reveal">
-              A cel-shaded 3D action-adventure where every fight is a real game of chess.
-              Walk an open world of seven realms as the last student of a burned academy, duel
-              engine-powered legends for their thrones, and then notice that something from the sky has started watching.
-            </p>
-            <div class="game-ctas reveal">
-              <a class="btn btn-gold" href="https://yohaann196.github.io/gamb1t/" target="_blank" rel="noopener">Play free in your browser <span aria-hidden="true">↗</span></a>
-              <a class="btn btn-ghost-gold" href="https://github.com/yohaann196/gamb1t" target="_blank" rel="noopener">Source on GitHub</a>
-            </div>
-          </div>
-
-          <figure class="trailer reveal">
-            <button class="trailer-play" type="button" aria-label="Play the GAMB1T v1-beta trailer">
-              <img src="assets/img/title.jpg" alt="GAMB1T title screen: a cloaked figure overlooking a castle and cherry-blossom islands" width="1280" height="720" />
-              <span class="play-badge"><span class="play-icon" aria-hidden="true"></span><span>Watch the v1-beta trailer <small>2:02</small></span></span>
-            </button>
-            <figcaption>v1-beta trailer · in-engine footage</figcaption>
-          </figure>
-        </div>
-
-        <dl class="facts">
-          <div class="fact reveal"><dd>7</dd><dt>realms, each with a throne and a phased boss</dt></div>
-          <div class="fact reveal"><dd>6</dd><dt>endings across three paths</dt></div>
-          <div class="fact reveal"><dd>100</dd><dt>trophies, plus twelve hidden chess secrets</dt></div>
-          <div class="fact reveal"><dd>40</dd><dt>lost pawns hidden across the world</dt></div>
-          <div class="fact reveal"><dd>25</dd><dt>soundtrack pieces, a theme for every realm</dt></div>
-        </dl>
-
-        <div class="pillars">
-          <article class="pillar reveal">
-            <img src="assets/img/world-ruins.jpg" alt="The hero runs through grassy ruins toward a stone arena" loading="lazy" width="1280" height="720" />
-            <div>
-              <h3>An open world worth walking</h3>
-              <p>Over-the-shoulder camera, hearts and stamina, dodge rolls and a paraglider. Painterly terrain, a day/night cycle, fog gates and fast travel.</p>
-            </div>
-          </article>
-          <article class="pillar reveal">
-            <img src="assets/img/battle-board.jpg" alt="A chess battle with timers, energy bar, techniques and move list" loading="lazy" width="1280" height="720" />
-            <div>
-              <h3>Chess you actually learn from</h3>
-              <p>Every move graded from Brilliant to Blunder, a post-game evaluation graph, and an Oracle's Eye that shows the best move and explains why.</p>
-            </div>
-          </article>
-          <article class="pillar reveal">
-            <img src="assets/img/watcher.jpg" alt="A green alien with headphones under the words: and something is watching" loading="lazy" width="1280" height="720" />
-            <div>
-              <h3>Stranger than it looks</h3>
-              <p>A witty alien who plays the real Alien Gambit, a detour to a planet of checkers, a Colosseum of puzzle gladiators and a history-making title match.</p>
-            </div>
-          </article>
-        </div>
-
-        <div class="gallery" role="region" aria-label="GAMB1T screenshots" tabindex="0">
-          <figure><img src="assets/img/world-lake.jpg" alt="The hero stands at the edge of a lake under a pink dusk sky" loading="lazy" width="1280" height="720" /><figcaption>The first shore</figcaption></figure>
-          <figure><img src="assets/img/world-glide.jpg" alt="The hero paraglides over a volcanic red ridge" loading="lazy" width="1280" height="720" /><figcaption>Gliding the ember ridge</figcaption></figure>
-          <figure><img src="assets/img/world-field.jpg" alt="Open green fields with the exploration HUD" loading="lazy" width="1280" height="720" /><figcaption>Open fields, day cycle</figcaption></figure>
-          <figure><img src="assets/img/ghost.jpg" alt="A blue pawn ghost named Passant greets the player" loading="lazy" width="1280" height="720" /><figcaption>Passant, a ghost of a pawn</figcaption></figure>
-        </div>
-
-        <div class="roadmap">
-          <h3 class="roadmap-title reveal">The road to the true ending</h3>
-          <ol class="chapters">
-            <li class="ch live reveal"><span class="ch-n">Ch. 1</span><span class="ch-name">Dethrone the Seven</span><span class="ch-tag">Out now · v1-beta</span></li>
-            <li class="ch next reveal"><span class="ch-n">Ch. 2</span><span class="ch-name">The Rifting Age</span><span class="ch-tag">Next</span></li>
-            <li class="ch reveal"><span class="ch-n">Ch. 3</span><span class="ch-name">The Romantic Era</span><span class="ch-tag">Planned</span></li>
-            <li class="ch reveal"><span class="ch-n">Ch. 4</span><span class="ch-name">The Hypermodern Frontier</span><span class="ch-tag">Planned</span></li>
-            <li class="ch reveal"><span class="ch-n">Ch. 5</span><span class="ch-name">The Engine War</span><span class="ch-tag">Planned</span></li>
-          </ol>
-        </div>
+  <main>
+    <section class="intro wrap">
+      <h1 class="mark" aria-label="@games"><span>@</span>games</h1>
+      <div class="intro-row">
+        <p class="tagline">A small game studio, accelerated by AI.<br />Everything we make runs free in your browser.</p>
+        <p class="count"><b id="count">1</b> game in the library<br /><span>More coming soon</span></p>
       </div>
     </section>
 
-    <!-- METHOD -->
-    <section class="method" id="method" aria-labelledby="method-title">
-      <div class="wrap">
-        <div class="section-head light">
-          <p class="kicker"><span class="idx">02</span> Method</p>
-        </div>
-        <h2 id="method-title" class="big reveal">AI does the heavy lifting.<br /><em>People decide what's worth lifting.</em></h2>
-
-        <div class="split">
-          <div class="split-col reveal">
-            <h3><span class="tag tag-human">Human</span> We own the soul</h3>
-            <ul class="checks">
-              <li>Story, tone and the joke landing at the right moment</li>
-              <li>Game feel: what a perfect dodge should feel like</li>
-              <li>Taste: which ninety ideas to cut so ten can shine</li>
-              <li>Playtesting, and the final call on every release</li>
-            </ul>
-          </div>
-          <div class="split-col reveal">
-            <h3><span class="tag tag-machine">Machine</span> Agents move the mountain</h3>
-            <ul class="checks">
-              <li>Systems, tooling and the thousand small fixes</li>
-              <li>Test suites and headless smoke tests that play the world</li>
-              <li>Content at scale: puzzles mined from engine self-play</li>
-              <li>Review passes, run again and again until it holds up</li>
-            </ul>
-          </div>
-        </div>
-
-        <ol class="loop" aria-label="Our production loop">
-          <li class="reveal"><span class="loop-n">01</span><h4>Direct</h4><p>A human writes the intent: the fantasy, the feel, the rules of the world.</p></li>
-          <li class="reveal"><span class="loop-n">02</span><h4>Build</h4><p>Coding agents turn intent into working systems in hours, not sprints.</p></li>
-          <li class="reveal"><span class="loop-n">03</span><h4>Prove</h4><p>Every change ships with tests. Bots play the build before people do.</p></li>
-          <li class="reveal"><span class="loop-n">04</span><h4>Play</h4><p>We play it, cut what's dull, sharpen what's fun, and go again.</p></li>
-        </ol>
-
-        <div class="principles">
-          <div class="principle reveal"><h4>Playable, early</h4><p>Everything runs in a browser tab. No installs, no store page, no waiting.</p></div>
-          <div class="principle reveal"><h4>Open by default</h4><p>Our code is public. Fork it, learn from it, send a pull request.</p></div>
-          <div class="principle reveal"><h4>Honest credits</h4><p>Music, models and engines are credited and licensed. AI is a tool we name, not hide.</p></div>
+    <section class="library wrap" id="library" aria-labelledby="lib-title">
+      <div class="lib-head">
+        <h2 id="lib-title">Library</h2>
+        <div class="filters" role="group" aria-label="Filter games">
+          <button type="button" class="chip on" data-filter="all">All</button>
+          <button type="button" class="chip" data-filter="playable">Playable now</button>
+          <button type="button" class="chip" data-filter="soon">Coming soon</button>
         </div>
       </div>
+
+      <ul class="grid" id="grid"></ul>
     </section>
 
-    <!-- BUILD LOG -->
-    <section class="log" id="log" aria-labelledby="log-title">
-      <div class="wrap">
-        <div class="section-head light">
-          <p class="kicker"><span class="idx">03</span> Build log</p>
-          <p class="status mono">Source: GAMB1T commit history</p>
-        </div>
-        <h2 id="log-title" class="big reveal">Forty-eight hours,<br /><em>first commit to beta.</em></h2>
-        <p class="log-lede reveal">
-          This is what AI-accelerated looks like in practice. A sample of the GAMB1T history, timed from the very first commit.
+    <section class="about wrap" id="about" aria-labelledby="about-title">
+      <h2 id="about-title">About</h2>
+      <div class="about-body">
+        <p class="about-lead">
+          @games is a tiny studio that uses AI to build at a pace a team our size normally couldn't.
+          People set the direction and make the calls on story, feel and what's fun. AI agents help write the code,
+          the tests and the tools.
         </p>
-
-        <ol class="timeline">
-          <li class="reveal"><time>H+00</time><div><h4>Core game in one commit</h4><p>3D world, chess battles, puzzles, cutscenes and the UI scaffold.</p></div></li>
-          <li class="reveal"><time>H+00:28</time><div><h4>A robot plays first</h4><p>Headless-browser smoke test walks the world on every change.</p></div></li>
-          <li class="reveal"><time>H+03</time><div><h4>Puzzles from the machine</h4><p>A full puzzle set mined from engine self-play.</p></div></li>
-          <li class="reveal"><time>H+07</time><div><h4>Anime cutscene engine</h4><p>A new manga-style player and 30+ directed cutscenes.</p></div></li>
-          <li class="reveal"><time>H+13</time><div><h4>The Alien Gambit lands</h4><p>The real opening line, a checkers engine and a chess-secrets detector.</p></div></li>
-          <li class="reveal"><time>H+29</time><div><h4>The world gets beautiful</h4><p>Painterly terrain, real mountains, new skies and a horizon.</p></div></li>
-          <li class="reveal"><time>H+34</time><div><h4>An oracle that explains itself</h4><p>Oracle's Eye verified on tactics, now says why its move is best. Rated Match mode ships.</p></div></li>
-          <li class="reveal"><time>H+36</time><div><h4>A title match in Geneva</h4><p>Special event story, rewards and a career wardrobe.</p></div></li>
-          <li class="reveal done"><time>H+48</time><div><h4>v1-beta: Chapter 1 is out</h4><p>100 commits, 26k lines of TypeScript, 109 tests passing.</p></div></li>
-        </ol>
-      </div>
-    </section>
-
-    <!-- OPEN SOURCE / JOIN -->
-    <section class="open" id="open" aria-labelledby="open-title">
-      <div class="wrap open-grid">
-        <div>
-          <div class="section-head light">
-            <p class="kicker"><span class="idx">04</span> Open source</p>
-          </div>
-          <h2 id="open-title" class="big reveal">Come build<br /><em>the next chapter.</em></h2>
-          <p class="open-lede reveal">GAMB1T is open source, and Chapter 2 is being planned right now. Code, art, music, puzzles, story ideas and bug reports are all welcome.</p>
-          <div class="hero-ctas reveal">
-            <a class="btn" href="https://github.com/yohaann196/gamb1t" target="_blank" rel="noopener">Contribute on GitHub <span aria-hidden="true">↗</span></a>
-            <a class="btn btn-ghost" href="https://github.com/yohaann196/gamb1t/issues" target="_blank" rel="noopener">Report a bug</a>
-          </div>
-        </div>
-        <div class="term reveal" aria-label="Getting started">
-          <div class="term-bar"><span></span><span></span><span></span><b>~/gamb1t</b></div>
-<pre><code><span class="c"># run it locally</span>
-<span class="p">$</span> git clone github.com/yohaann196/gamb1t
-<span class="p">$</span> npm install &amp;&amp; npm run dev
-
-<span class="c"># good first contributions</span>
-<span class="k">→</span> new chess secrets &amp; trophies
-<span class="k">→</span> new lore merchants
-<span class="k">→</span> cutscene polish
-<span class="k">→</span> accessibility
-<span class="k">→</span> performance on low-end machines<span class="cursor" aria-hidden="true"></span></code></pre>
-        </div>
+        <ul class="points">
+          <li><b>Browser-first.</b> No installs or accounts. Open a link and play.</li>
+          <li><b>Open source.</b> Our code is public on GitHub. Contributions welcome.</li>
+          <li><b>Shipped early.</b> Games go out as playable betas and keep improving.</li>
+        </ul>
       </div>
     </section>
   </main>
 
-  <footer class="foot">
-    <div class="wrap">
-      <p class="foot-mark" aria-hidden="true"><span>@</span>games</p>
-      <div class="foot-row">
-        <p>© 2026 @games. Hand-made worlds, built at machine speed.</p>
-        <ul>
-          <li><a href="https://yohaann196.github.io/gamb1t/" target="_blank" rel="noopener">Play GAMB1T</a></li>
-          <li><a href="https://github.com/yohaann196/gamb1t" target="_blank" rel="noopener">GitHub</a></li>
-          <li><a href="#top">Back to top ↑</a></li>
-        </ul>
-      </div>
-      <p class="fine">
-        GAMB1T is a parody: real chess personalities appear under changed names, and no affiliation or endorsement is implied.
-        Music by Kevin MacLeod (incompetech.com), CC BY 4.0. Character models by Quaternius, CC0. Chess engine: Stockfish.js, GPL-3.0.
-      </p>
-    </div>
+  <footer class="foot wrap">
+    <p>© 2026 @games</p>
+    <p><a href="https://github.com/yohaann196" target="_blank" rel="noopener">GitHub</a></p>
   </footer>
-
-  <dialog class="modal" id="trailer-modal" aria-label="GAMB1T v1-beta trailer">
-    <button class="modal-close" type="button" aria-label="Close trailer">✕</button>
-    <video controls playsinline preload="none" poster="assets/img/title.jpg">
-      <source src="https://yohaann196.github.io/gamb1t/media/v1-beta-trailer-2.mp4" type="video/mp4" />
-    </video>
-  </dialog>
 
   <script src="main.js" defer></script>
 </body>
