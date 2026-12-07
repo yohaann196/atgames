@@ -12,6 +12,8 @@
       tags: ['Browser', 'Free', 'Open source'],
       play: 'https://yohaann196.github.io/gamb1t/',
       source: 'https://github.com/yohaann196/gamb1t',
+      // From the repo's git history (commit author) and source tree.
+      stats: { commits: 100, aiCommits: 99, loc: 26600, tests: 109 },
     },
     { status: 'soon' },
     { status: 'soon' },
@@ -52,6 +54,35 @@
   const grid = document.getElementById('grid');
   grid.innerHTML = games.map(card).join('');
   document.getElementById('count').textContent = games.filter((g) => g.status !== 'soon').length;
+
+  // Studio stats, summed over every game that has them
+  const live = games.filter((g) => g.stats);
+  const sum = (k) => live.reduce((n, g) => n + g.stats[k], 0);
+  const commits = sum('commits');
+  const ai = sum('aiCommits');
+  const human = commits - ai;
+  const pct = (n) => (commits ? Math.round((n / commits) * 100) : 0);
+  const kfmt = (n) => (n >= 1000 ? (n / 1000).toFixed(1).replace(/\.0$/, '') + 'k' : String(n));
+  const plural = (n, w) => `(${n} ${w}${n === 1 ? '' : 's'})`;
+  const set = (id, v) => { document.getElementById(id).textContent = v; };
+  set('s-games', games.filter((g) => g.status !== 'soon').length);
+  set('s-commits', commits);
+  set('s-loc', kfmt(sum('loc')));
+  set('s-tests', sum('tests'));
+  set('s-ai-pct', pct(ai) + '%');
+  set('s-human-pct', pct(human) + '%');
+  set('s-ai-n', plural(ai, 'commit'));
+  set('s-human-n', plural(human, 'commit'));
+  document.getElementById('s-bar-ai').style.width = (commits ? (ai / commits) * 100 : 0) + '%';
+  document.getElementById('s-bar-human').style.width = (commits ? (human / commits) * 100 : 0) + '%';
+  document.getElementById('s-bar').setAttribute('aria-label', `${pct(ai)}% of commits by AI, ${pct(human)}% by humans`);
+
+  // Rolling credits: clone the set once so the loop is seamless
+  const track = document.querySelector('.roll-track');
+  const copy = track.firstElementChild.cloneNode(true);
+  copy.setAttribute('aria-hidden', 'true');
+  copy.querySelectorAll('a').forEach((a) => a.setAttribute('tabindex', '-1'));
+  track.appendChild(copy);
 
   // Filters
   const chips = [...document.querySelectorAll('.chip')];

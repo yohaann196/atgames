@@ -4,7 +4,7 @@
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>@games</title>
-  <meta name="claude:search" content="The game library of @games, a small independent studio accelerated by AI. A dark page with a large wordmark and a shelf of game cards: GAMB1T, a 3D chess action-adventure playable free in the browser, and slots for more games coming soon." />
+  <meta name="claude:search" content="The game library of @games, a small independent studio accelerated by AI. A dark page with a large wordmark and a shelf of game cards: GAMB1T, a 3D chess action-adventure playable free in the browser, and slots for more games coming soon. Below are studio stats, endorsed AI models and rolling film-style credits." />
   <meta name="description" content="@games is a small independent game studio accelerated by AI. Browse our library and play free in your browser." />
   <meta name="theme-color" content="#0c0b0e" />
   <meta property="og:title" content="@games" />
@@ -20,7 +20,8 @@
     <a class="brand" href="#" aria-label="@games home"><span>@</span>games</a>
     <nav aria-label="Primary">
       <a href="#library">Library</a>
-      <a href="#about">About</a>
+      <a href="#stats">Stats</a>
+      <a href="#credits">Credits</a>
       <a href="https://github.com/yohaann196" target="_blank" rel="noopener">GitHub ↗</a>
     </nav>
   </header>
@@ -47,6 +48,49 @@
       <ul class="grid" id="grid"></ul>
     </section>
 
+
+    <section class="stats wrap" id="stats" aria-labelledby="stats-title">
+      <div class="sec-head">
+        <h2 id="stats-title">Studio stats</h2>
+        <p class="note">Counted from the git history of every game in the library.</p>
+      </div>
+      <dl class="stat-grid">
+        <div class="stat"><dt>Games</dt><dd id="s-games">1</dd></div>
+        <div class="stat"><dt>Total commits</dt><dd id="s-commits">100</dd></div>
+        <div class="stat"><dt>Lines of code</dt><dd id="s-loc">26.6k</dd></div>
+        <div class="stat"><dt>Automated tests</dt><dd id="s-tests">109</dd></div>
+      </dl>
+      <div class="split" aria-label="Commits by author">
+        <div class="split-labels">
+          <p><b id="s-ai-pct">99%</b> by AI <span id="s-ai-n">(99 commits)</span></p>
+          <p><b id="s-human-pct">1%</b> by humans <span id="s-human-n">(1 commit)</span></p>
+        </div>
+        <div class="bar" role="img" id="s-bar" aria-label="99% of commits by AI, 1% by humans">
+          <span class="bar-ai" id="s-bar-ai" style="width:99%"></span><span class="bar-human" id="s-bar-human" style="width:1%"></span>
+        </div>
+      </div>
+    </section>
+
+    <section class="models wrap" id="models" aria-labelledby="models-title">
+      <div class="sec-head">
+        <h2 id="models-title">Endorsed models</h2>
+        <p class="note">The AI models we trust to build our games. One for now.</p>
+      </div>
+      <ul class="model-list">
+        <li class="model">
+          <div class="model-id">
+            <span class="model-glyph" aria-hidden="true">✳</span>
+            <div>
+              <h3>Claude Opus 5.5</h3>
+              <p class="meta">Anthropic</p>
+            </div>
+          </div>
+          <p class="model-use">Writes code, tests and tooling under human direction. Authored 99 of GAMB1T's 100 commits.</p>
+          <p class="model-tag">Endorsed</p>
+        </li>
+      </ul>
+    </section>
+
     <section class="about wrap" id="about" aria-labelledby="about-title">
       <h2 id="about-title">About</h2>
       <div class="about-body">
@@ -62,11 +106,47 @@
         </ul>
       </div>
     </section>
+
+    <section class="credits" id="credits" aria-labelledby="credits-title">
+      <div class="wrap">
+        <div class="sec-head">
+          <h2 id="credits-title">Credits</h2>
+          <p class="note">Hover to pause.</p>
+        </div>
+      </div>
+      <div class="roll" tabindex="0" aria-label="Rolling credits, focus or hover to pause">
+        <div class="roll-track">
+          <div class="roll-set">
+            <p class="r-pre">@games presents</p>
+            <p class="r-title">GAMB1T</p>
+            <dl>
+              <div><dt>Built with</dt><dd>Claude Opus 5.5<small>Anthropic</small></dd></div>
+              <div><dt>Music</dt><dd>Kevin MacLeod<small><a href="https://incompetech.com" target="_blank" rel="noopener">incompetech.com</a> · CC BY 4.0</small><small>Full track list in public/music/CREDITS.txt</small></dd></div>
+              <div><dt>Character models</dt><dd><a href="https://quaternius.com" target="_blank" rel="noopener">Quaternius</a><small>CC0</small></dd></div>
+              <div><dt>Chess engine</dt><dd><a href="https://github.com/nmrugg/stockfish.js" target="_blank" rel="noopener">Stockfish.js</a><small>GPL-3.0</small></dd></div>
+              <div><dt>Puzzles</dt><dd>Procedurally mined from Stockfish self-play<small>scripts/puzzlegen</small></dd></div>
+            </dl>
+            <p class="r-end">More games coming soon</p>
+          </div>
+        </div>
+      </div>
+      <p class="wrap gpl">Because Stockfish is GPL-3.0, any build of GAMB1T you distribute must be distributed under GPL-compatible terms.</p>
+    </section>
   </main>
 
-  <footer class="foot wrap">
-    <p>© 2026 @games</p>
-    <p><a href="https://github.com/yohaann196" target="_blank" rel="noopener">GitHub</a></p>
+  <footer class="foot">
+    <div class="wrap">
+      <p class="foot-mark" aria-hidden="true"><span>@</span>games</p>
+      <div class="foot-row">
+        <p>© 2026 @games. A small game studio, accelerated by AI.</p>
+        <ul>
+          <li><a href="#library">Library</a></li>
+          <li><a href="https://github.com/yohaann196" target="_blank" rel="noopener">GitHub</a></li>
+          <li><a href="#">Back to top ↑</a></li>
+        </ul>
+      </div>
+      <p class="fine">GAMB1T is a parody: real chess personalities appear under changed names, and no affiliation or endorsement is implied.</p>
+    </div>
   </footer>
 
   <script src="main.js" defer></script>
