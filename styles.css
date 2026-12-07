@@ -205,7 +205,6 @@ h2 { font-size: clamp(28px, 3vw, 40px); letter-spacing: -0.03em; font-weight: 80
 .roll a { color: var(--bone); text-decoration-color: rgba(239, 233, 223, 0.35); text-underline-offset: 3px; }
 .roll a:hover { color: var(--signal); }
 .r-end { margin-top: 64px; color: var(--signal); font: 600 13px var(--mono); }
-.gpl { margin-top: 20px; color: var(--dim); font-size: 14px; }
 
 /* Big footer */
 .foot { padding: clamp(48px, 7vw, 88px) 0 40px; border-top: 1px solid var(--line); overflow: hidden; display: block; font-family: var(--display); }
@@ -225,7 +224,6 @@ h2 { font-size: clamp(28px, 3vw, 40px); letter-spacing: -0.03em; font-weight: 80
 .foot-row ul { display: flex; gap: 24px; flex-wrap: wrap; }
 .foot-row a { color: var(--bone); text-decoration: none; }
 .foot-row a:hover { color: var(--signal); }
-.fine { margin-top: 20px; font-size: 13px; color: #6f6960; max-width: 90ch; }
 
 @media (max-width: 960px) {
   .model { grid-template-columns: 1fr auto; }
